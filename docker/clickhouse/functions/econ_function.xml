@@ -1,0 +1,67 @@
+<functions>
+    <function>
+        <type>executable</type>
+        <name>calculate_dickey_fuller_stat_test</name>
+        <return_type>Float64</return_type>
+        <argument><type>Array(Float64)</type></argument>
+        <argument><type>UInt64</type></argument>
+        <format>TabSeparated</format>
+        <command>adf.sh</command>
+        <execute_direct>1</execute_direct>
+    </function>
+
+    <function>
+        <type>executable</type>
+        <name>calculate_autocorrelation_function</name>
+        <return_type>Array(Float64)</return_type>
+        <argument><type>Array(Float64)</type></argument>
+        <argument><type>UInt64</type></argument>
+        <format>TabSeparated</format>
+        <command>acf.sh</command>
+        <execute_direct>1</execute_direct>
+    </function>
+
+    <function>
+        <type>executable</type>
+        <name>calculate_partial_autocorrelation_function</name>
+        <return_type>Array(Float64)</return_type>
+        <argument><type>Array(Float64)</type></argument>
+        <argument><type>UInt64</type></argument>
+        <format>TabSeparated</format>
+        <command>pacf.sh</command>
+        <execute_direct>1</execute_direct>
+    </function>
+
+    <function>
+        <type>executable</type>
+        <name>estimate_sarimax_forecast</name>
+        <return_type>Array(Float64)</return_type>
+        <argument><type>Array(Float64)</type></argument>
+        <argument><type>Array(Float64)</type></argument>
+        <argument><type>Array(Float64)</type></argument>
+        <argument><type>UInt64</type></argument>
+        <argument><type>UInt64</type></argument>
+        <argument><type>UInt64</type></argument>
+        <argument><type>UInt64</type></argument>
+        <argument><type>UInt64</type></argument>
+        <argument><type>UInt64</type></argument>
+        <argument><type>UInt64</type></argument>
+        <argument><type>UInt64</type></argument>
+        <format>TabSeparated</format>
+        <command>sarimax.sh</command>
+        <execute_direct>1</execute_direct>
+    </function>
+
+    <function>
+        <type>executable</type>
+        <name>calculate_diebold_mariano_stat_test</name>
+        <return_type>Float64</return_type>
+        <argument><type>Array(Float64)</type></argument>
+        <argument><type>Array(Float64)</type></argument>
+        <argument><type>Array(Float64)</type></argument>
+        <argument><type>UInt64</type></argument>
+        <format>TabSeparated</format>
+        <command>dm.sh</command>
+        <execute_direct>1</execute_direct>
+    </function>
+</functions>

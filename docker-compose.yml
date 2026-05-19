@@ -1,0 +1,13 @@
+services:
+  clickhouse:
+    build:
+      context: .
+      dockerfile: docker/Dockerfile
+    container_name: econ-clickhouse
+    ports:
+      - "8123:8123"
+      - "9000:9000"
+    ulimits:
+      nofile:
+        soft: 262144
+        hard: 262144
